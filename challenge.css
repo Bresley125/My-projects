@@ -213,4 +213,19 @@ footer {
 
 
 
+.secret-btn {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    padding: 7px 10px;
+    font-size: 9px;
+    background: #222;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
 
+.secret-btn:hover {
+    background: #444;
+}
